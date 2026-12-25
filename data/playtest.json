@@ -1,0 +1,170 @@
+[
+  {
+    "start": "lionelmessi",
+    "target": "shah",
+    "rule": "closed",
+    "stop": "deepika",
+    "par": 5,
+    "clue": "Find a PSG teammate who appeared in an action film. A football comedy leads to Bollywood.",
+    "menuSeed": 1
+  },
+  {
+    "start": "ladygaga",
+    "target": "drake",
+    "rule": "change",
+    "par": 4,
+    "clue": "A duet leads to a talk-show guest, then to a heist film and a music collaboration.",
+    "menuSeed": 2
+  },
+  {
+    "start": "rohit",
+    "target": "tomcruise",
+    "rule": "via",
+    "stop": "anil",
+    "par": 4,
+    "clue": "Look for a teammate married to someone who starred with Anil Kapoor in Mubarakan.",
+    "menuSeed": 3
+  },
+  {
+    "start": "virat",
+    "target": "ranveer",
+    "rule": "family",
+    "par": 3,
+    "clue": "Look for a teammate who appeared on Karan’s talk show. Then find another guest.",
+    "menuSeed": 4
+  },
+  {
+    "start": "zendaya",
+    "target": "rihanna",
+    "rule": "express",
+    "par": 3,
+    "clue": "A Spider-Man cast member leads to a talk-show host who interviewed Rihanna.",
+    "menuSeed": 5
+  },
+  {
+    "start": "lebronjames",
+    "target": "deepika",
+    "rule": "closed",
+    "stop": "davidletterman",
+    "par": 4,
+    "clue": "Start with the Space Jam sequel. Two TV appearances lead to an action film with Deepika.",
+    "menuSeed": 6
+  },
+  {
+    "start": "priyanka",
+    "target": "cillianmurphy",
+    "rule": "change",
+    "par": 3,
+    "clue": "Follow Baywatch to a talk-show guest. Then look for the cast of Dunkirk.",
+    "menuSeed": 7
+  },
+  {
+    "start": "taylorswift",
+    "target": "sachin",
+    "rule": "via",
+    "stop": "virat",
+    "par": 6,
+    "clue": "A TV host leads to a spy film. A Bollywood ensemble then connects to cricket by marriage.",
+    "menuSeed": 8
+  },
+  {
+    "start": "kylianmbappe",
+    "target": "ranveer",
+    "rule": "family",
+    "par": 5,
+    "clue": "Stay with PSG until you find a footballer with a Hollywood credit. Then look for Gully Boy.",
+    "menuSeed": 9
+  },
+  {
+    "start": "smritimandhana",
+    "target": "hardik",
+    "rule": "express",
+    "par": 4,
+    "clue": "Use the women’s T20 team to find a guest on a comedy show. The host connects to Hardik.",
+    "menuSeed": 10
+  },
+  {
+    "start": "rihanna",
+    "target": "kareena",
+    "rule": "closed",
+    "stop": "deepika",
+    "par": 4,
+    "clue": "Two talk-show appearances lead to a cast member of The Great Gatsby.",
+    "menuSeed": 11
+  },
+  {
+    "start": "anil",
+    "target": "harrystyles",
+    "rule": "change",
+    "par": 4,
+    "clue": "Use a Mission film to reach a talk-show guest, then look for Baywatch.",
+    "menuSeed": 12
+  },
+  {
+    "start": "ms",
+    "target": "zendaya",
+    "rule": "via",
+    "stop": "alia",
+    "par": 6,
+    "clue": "Find a teammate who went on Karan’s show. Alia’s spy film leads to the cast of Dune.",
+    "menuSeed": 13
+  },
+  {
+    "start": "scarlettjohansson",
+    "target": "virat",
+    "rule": "family",
+    "par": 6,
+    "clue": "Start with Sing and look for a Baywatch star. A Bollywood talk show leads to cricket.",
+    "menuSeed": 14
+  },
+  {
+    "start": "jackiechan",
+    "target": "priyanka",
+    "rule": "express",
+    "par": 3,
+    "clue": "A TV host leads to a guest who shared a Baywatch credit with Priyanka.",
+    "menuSeed": 15
+  },
+  {
+    "start": "rohit",
+    "target": "willsmith",
+    "rule": "closed",
+    "stop": "karan",
+    "par": 5,
+    "clue": "Use a teammate’s marriage to reach a Bollywood film. A talk-show host connects the two industries.",
+    "menuSeed": 16
+  },
+  {
+    "start": "justinbieber",
+    "target": "scarlettjohansson",
+    "rule": "change",
+    "par": 3,
+    "clue": "A duet leads to a talk-show guest who appeared in Sing.",
+    "menuSeed": 17
+  },
+  {
+    "start": "neymar",
+    "target": "ranbir",
+    "rule": "via",
+    "stop": "alia",
+    "par": 3,
+    "clue": "A Hollywood action film connects to a guest on Karan’s show. Finish with a marriage.",
+    "menuSeed": 18
+  },
+  {
+    "start": "virat",
+    "target": "anushka",
+    "rule": "family",
+    "par": 4,
+    "clue": "A cricketer on Karan’s show connects to a Dil Dhadakne Do actor.",
+    "menuSeed": 19
+  },
+  {
+    "start": "michaeljordan",
+    "target": "cristianoronaldo",
+    "rule": "express",
+    "par": 6,
+    "clue": "Space Jam starts a chain of film credits. A footballer’s cameo will get you back to sport.",
+    "menuSeed": 20
+  }
+]

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 130" preserveAspectRatio="none" fill="#164ecc">
+ <defs><g id="train">
+   <path d="M0 23V4Q0 0 6 0H139Q146 0 153 10L160 19Q161 23 155 23Z" fill="#ffcb38" stroke="#162d74" stroke-width="2"/>
+   <path d="M5 4h16v9H5zM24 4h16v9H24zM60 4h16v9H60zM79 4h16v9H79zM115 4h16v9h-16zM135 4h9l8 9h-17zM44 4h13v17H44zM98 4h13v17H98z" fill="#103787"/>
+   <path d="M50.5 4V20M104.5 4V20" stroke="#ffcf41" stroke-width="1.5"/>
+   <path d="M2 17h41m15 0h39m15 0h45" stroke="#ff7334" stroke-width="4"/>
+   <path d="M151 17h5" stroke="#fff" stroke-width="3"/>
+  </g></defs><use href="#train" transform="translate(393 48)"/><use href="#train" transform="translate(390 48) scale(-1 1)"/>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 960" fill="none">
+<defs>
+ <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.25" fill="#4561ab" opacity=".35"/></pattern>
+ <g id="stop"><circle r="13" fill="white" stroke="#1d294d" stroke-width="5"/><circle r="5" fill="#1d294d"/></g>
+</defs>
+<rect width="1440" height="960" fill="url(#grid)"/>
+<g stroke-width="11" stroke-linejoin="round">
+ <path d="M-120 118H140Q165 118 165 143V267L308 410V635L480 807V1050" stroke="#23b995"/>
+ <path d="M60 1040V823L246 637H508L788 357H1008L1134 231H1520" stroke="#316bfa"/>
+ <path d="M-110 356H62L165 253V-100M1088 1100V701L1216 573H1520" stroke="#ee9660"/>
+ <path d="M1600 719H1305L1196 610V422L1336 282V-200" stroke="#8e5bff"/>
+ <path d="M-20 890H184L286 788V534L415 405H912L1128 189V-120" stroke="#e43786"/>
+</g>
+<g>
+ <use href="#stop" x="165" y="253"/><use href="#stop" x="308" y="513"/><use href="#stop" x="144" y="739"/><use href="#stop" x="286" y="637"/><use href="#stop" x="1196" y="593"/><use href="#stop" x="1222" y="396"/><use href="#stop" x="1336" y="231"/><use href="#stop" x="1401" y="719"/><use href="#stop" x="66" y="118"/><use href="#stop" x="1381" y="573"/>
+</g></svg>

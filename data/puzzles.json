@@ -1,0 +1,506 @@
+[
+  {
+    "start": "taylorswift",
+    "target": "virat",
+    "rule": "closed",
+    "stop": "anushka",
+    "par": 6,
+    "clue": "Two talk-show appearances lead to a Hollywood film with Deepika Padukone. Then look for a cricket guest on Karan’s show.",
+    "menuSeed": 1
+  },
+  {
+    "start": "lionelmessi",
+    "target": "ranveer",
+    "rule": "family",
+    "par": 4,
+    "clue": "A PSG teammate also appears in a Hollywood action film with a Bollywood star.",
+    "menuSeed": 2
+  },
+  {
+    "start": "rihanna",
+    "target": "jackiechan",
+    "rule": "via",
+    "stop": "cateblanchett",
+    "par": 3,
+    "clue": "Start with the heist movie. Then look for someone who interviewed both actors.",
+    "menuSeed": 3
+  },
+  {
+    "start": "ladygaga",
+    "target": "serenawilliams",
+    "rule": "change",
+    "par": 3,
+    "clue": "Follow a duet to a guest on Graham Norton, then switch to a heist film.",
+    "menuSeed": 4
+  },
+  {
+    "start": "michaeljordan",
+    "target": "shakira",
+    "rule": "express",
+    "par": 3,
+    "clue": "Start on the Space Jam court. Two animated films lead to the singer.",
+    "menuSeed": 5
+  },
+  {
+    "start": "christophernolan",
+    "target": "sachin",
+    "rule": "closed",
+    "stop": "karan",
+    "par": 6,
+    "clue": "An Oppenheimer actor leads to a wrestling film. Use Baywatch to get to Bollywood.",
+    "menuSeed": 6
+  },
+  {
+    "start": "ms",
+    "target": "anushka",
+    "rule": "family",
+    "par": 4,
+    "clue": "Find an India teammate with a Double XL credit. Then follow the films to Sultan.",
+    "menuSeed": 7
+  },
+  {
+    "start": "cristianoronaldo",
+    "target": "tomcruise",
+    "rule": "via",
+    "stop": "neymar",
+    "par": 5,
+    "clue": "Look for someone who played for Real Madrid and Brazil. Neymar’s film credit opens the next door.",
+    "menuSeed": 8
+  },
+  {
+    "start": "anil",
+    "target": "edsheeran",
+    "rule": "change",
+    "par": 4,
+    "clue": "Start with a spy film, then look for a Graham Norton guest with a Sing credit.",
+    "menuSeed": 9
+  },
+  {
+    "start": "alia",
+    "target": "justinbieber",
+    "rule": "express",
+    "par": 4,
+    "clue": "The international cast of Heart of Stone leads to a talk show. Finish with a song.",
+    "menuSeed": 10
+  },
+  {
+    "start": "stephencurry",
+    "target": "amitabh",
+    "rule": "closed",
+    "stop": "lebronjames",
+    "par": 4,
+    "clue": "An Olympic teammate sat down with David Letterman. Look for another guest from Indian cinema.",
+    "menuSeed": 11
+  },
+  {
+    "start": "ranbir",
+    "target": "galgadot",
+    "rule": "family",
+    "par": 3,
+    "clue": "Follow the Brahmāstra cast to someone with an international spy film credit.",
+    "menuSeed": 12
+  },
+  {
+    "start": "zendaya",
+    "target": "rohit",
+    "rule": "via",
+    "stop": "shah",
+    "par": 6,
+    "clue": "The Space Jam sequel leads to a guest on David Letterman’s show. Two hosts will get you to cricket.",
+    "menuSeed": 13
+  },
+  {
+    "start": "karan",
+    "target": "cillianmurphy",
+    "rule": "change",
+    "par": 4,
+    "clue": "A guest on Karan’s show appeared in Baywatch. Switch to a talk show, then a war film.",
+    "menuSeed": 14
+  },
+  {
+    "start": "keanureeves",
+    "target": "shakira",
+    "rule": "express",
+    "par": 4,
+    "clue": "Start in The Matrix. Look for films about Pompeii, a juror and an animated city.",
+    "menuSeed": 15
+  },
+  {
+    "start": "babarazam",
+    "target": "virat",
+    "rule": "closed",
+    "stop": "mandeepsingh",
+    "par": 6,
+    "clue": "Use Karachi to reach Afghanistan’s squad. Look for Kolkata teammates who can get you to India.",
+    "menuSeed": 16
+  },
+  {
+    "start": "dwaynejohnson",
+    "target": "ms",
+    "rule": "family",
+    "par": 4,
+    "clue": "A Baywatch cast member appeared on Karan’s show. Find a cricket guest from the 2019 World Cup.",
+    "menuSeed": 17
+  },
+  {
+    "start": "margotrobbie",
+    "target": "neymar",
+    "rule": "via",
+    "stop": "deepika",
+    "par": 4,
+    "clue": "Start with Birds of Prey, then look for a courtroom film. Deepika shares a film credit with the footballer.",
+    "menuSeed": 18
+  },
+  {
+    "start": "dualipa",
+    "target": "eminem",
+    "rule": "change",
+    "par": 3,
+    "clue": "Look for a Graham Norton guest in Ocean’s 8. End on a music collaboration.",
+    "menuSeed": 19
+  },
+  {
+    "start": "davidbeckham",
+    "target": "akshay",
+    "rule": "express",
+    "par": 4,
+    "clue": "A talk-show host leads to a Hollywood spy star. A Mission film connects him to Bollywood.",
+    "menuSeed": 20
+  },
+  {
+    "start": "sanju",
+    "target": "anil",
+    "rule": "closed",
+    "stop": "kl",
+    "par": 3,
+    "clue": "A teammate from the T20 squad is married to someone in Dil Dhadakne Do.",
+    "menuSeed": 21
+  },
+  {
+    "start": "priyanka",
+    "target": "virat",
+    "rule": "family",
+    "par": 3,
+    "clue": "Find a talk-show host who interviewed an India player from the 2023 World Cup squad.",
+    "menuSeed": 22
+  },
+  {
+    "start": "shah",
+    "target": "cristianoronaldo",
+    "rule": "via",
+    "stop": "neymar",
+    "par": 4,
+    "clue": "Look for a Chennai Express star in a Hollywood action film. Then use Brazil’s World Cup squad.",
+    "menuSeed": 23
+  },
+  {
+    "start": "justinbieber",
+    "target": "michaeljordan",
+    "rule": "change",
+    "par": 4,
+    "clue": "A talk-show guest leads to a Nanny McPhee film. Switch back to TV before Space Jam.",
+    "menuSeed": 24
+  },
+  {
+    "start": "kylianmbappe",
+    "target": "akshay",
+    "rule": "express",
+    "par": 4,
+    "clue": "Stay with PSG until you find a footballer with a Hollywood cameo. Then head for Singham Again.",
+    "menuSeed": 25
+  },
+  {
+    "start": "shah",
+    "target": "ellyseperry",
+    "rule": "closed",
+    "stop": "richaghosh",
+    "par": 5,
+    "clue": "A comedy host connects you to the women’s T20 squad. The last stop is a WPL team.",
+    "menuSeed": 26
+  },
+  {
+    "start": "lebronjames",
+    "target": "virat",
+    "rule": "family",
+    "par": 6,
+    "clue": "A Space Jam cast member met David Letterman. Follow a second guest to Indian comedy and cricket.",
+    "menuSeed": 27
+  },
+  {
+    "start": "michaeljordan",
+    "target": "kareena",
+    "rule": "via",
+    "stop": "davidletterman",
+    "par": 6,
+    "clue": "From Space Jam, follow a Jumanji actor to an animated film. A singer there met Letterman.",
+    "menuSeed": 28
+  },
+  {
+    "start": "tomholland",
+    "target": "harrystyles",
+    "rule": "change",
+    "par": 3,
+    "clue": "A guest from Graham Norton’s sofa leads to a heist movie. Follow a different episode to Harry.",
+    "menuSeed": 29
+  },
+  {
+    "start": "sachin",
+    "target": "leonardodicaprio",
+    "rule": "express",
+    "par": 5,
+    "clue": "A World Cup teammate married a film star. Look for a Bollywood actor in The Great Gatsby.",
+    "menuSeed": 30
+  },
+  {
+    "start": "rohit",
+    "target": "shah",
+    "rule": "closed",
+    "stop": "karan",
+    "menuSeed": 31,
+    "par": 3,
+    "clue": "Find a Mumbai teammate who went on a comedy show. The host also welcomed Shah Rukh."
+  },
+  {
+    "start": "karan",
+    "target": "sachin",
+    "rule": "family",
+    "menuSeed": 32,
+    "par": 3,
+    "clue": "A guest on Karan’s show played in the 2023 World Cup. Look for someone who also made the 2011 squad."
+  },
+  {
+    "start": "scarlettjohansson",
+    "target": "shakira",
+    "rule": "via",
+    "stop": "dannydevito",
+    "menuSeed": 33,
+    "par": 4,
+    "clue": "Start in The Jungle Book. A Space Jam cast member leads to two more animated films."
+  },
+  {
+    "start": "ladygaga",
+    "target": "rihanna",
+    "rule": "change",
+    "menuSeed": 34,
+    "par": 3,
+    "clue": "A duet leads to a TV guest. Follow the cast of a heist film from there."
+  },
+  {
+    "start": "anil",
+    "target": "travishead",
+    "rule": "express",
+    "menuSeed": 35,
+    "par": 3,
+    "clue": "A Mubarakan co-star married a cricketer. Follow his 2016 team."
+  },
+  {
+    "start": "shane",
+    "target": "deepika",
+    "rule": "closed",
+    "stop": "karan",
+    "menuSeed": 36,
+    "par": 4,
+    "clue": "A 2016 Bangalore teammate married an actor in Dil Dhadakne Do. Finish with Fighter."
+  },
+  {
+    "start": "lionelmessi",
+    "target": "alia",
+    "rule": "family",
+    "menuSeed": 37,
+    "par": 3,
+    "clue": "Find a PSG player with a Hollywood film credit. A cast member joined Alia on a talk show."
+  },
+  {
+    "start": "virat",
+    "target": "harrystyles",
+    "rule": "via",
+    "stop": "dwaynejohnson",
+    "menuSeed": 38,
+    "par": 4,
+    "clue": "A marriage leads to an ensemble film. Someone from that cast appeared in Baywatch."
+  },
+  {
+    "start": "taylorswift",
+    "target": "neymar",
+    "rule": "change",
+    "menuSeed": 39,
+    "par": 4,
+    "clue": "Start with a country duet. Look for a Tomorrowland actor who shared a talk show with a rapper."
+  },
+  {
+    "start": "drake",
+    "target": "lebronjames",
+    "rule": "express",
+    "menuSeed": 40,
+    "par": 4,
+    "clue": "Two recording credits take you to Parachute. An actor there also worked on Smallfoot."
+  },
+  {
+    "start": "akshay",
+    "target": "virat",
+    "rule": "closed",
+    "stop": "anushka",
+    "menuSeed": 41,
+    "par": 3,
+    "clue": "Look for a Bade Miyan Chote Miyan actor in Double XL. A cricketer in that film played for India in 2019."
+  },
+  {
+    "start": "stephencurry",
+    "target": "scarlettjohansson",
+    "rule": "family",
+    "menuSeed": 42,
+    "par": 4,
+    "clue": "Start on the Olympic team. Follow three animated films, beginning with Smallfoot."
+  },
+  {
+    "start": "anushka",
+    "target": "galgadot",
+    "rule": "via",
+    "stop": "alia",
+    "menuSeed": 43,
+    "par": 3,
+    "clue": "An Ae Dil Hai Mushkil co-star married Alia. Look for a spy film after that."
+  },
+  {
+    "start": "dwaynejohnson",
+    "target": "taylorswift",
+    "rule": "change",
+    "menuSeed": 44,
+    "par": 3,
+    "clue": "A rapper from Graham Norton’s show has a Piece by Piece credit. Finish with Bad Blood."
+  },
+  {
+    "start": "leonardodicaprio",
+    "target": "priyanka",
+    "rule": "express",
+    "menuSeed": 45,
+    "par": 3,
+    "clue": "Find someone from Shutter Island in Monica. A cast member there also worked on We Can Be Heroes."
+  },
+  {
+    "start": "kamal",
+    "target": "ranveer",
+    "rule": "closed",
+    "stop": "deepika",
+    "menuSeed": 46,
+    "par": 3,
+    "clue": "Follow Kalki 2898 AD into Brahmāstra. Look for a Gully Boy star."
+  },
+  {
+    "start": "anupam",
+    "target": "ms",
+    "rule": "family",
+    "menuSeed": 47,
+    "par": 3,
+    "clue": "A Dabangg cast member also worked on Double XL. Follow an India squad from there."
+  },
+  {
+    "start": "amitabh",
+    "target": "casemiro",
+    "rule": "via",
+    "stop": "neymar",
+    "menuSeed": 48,
+    "par": 3,
+    "clue": "Find the Kalki 2898 AD actor in a film with Neymar. Follow the Brazil squad."
+  },
+  {
+    "start": "bradleycooper",
+    "target": "zendaya",
+    "rule": "change",
+    "menuSeed": 49,
+    "par": 3,
+    "clue": "A duet leads to a TV guest with a Spider-Man credit."
+  },
+  {
+    "start": "michaeljordan",
+    "target": "margotrobbie",
+    "rule": "express",
+    "menuSeed": 50,
+    "par": 4,
+    "clue": "Start with Space Jam. Follow an actor through Poolman, then Georgetown."
+  },
+  {
+    "start": "jackiechan",
+    "target": "karan",
+    "rule": "closed",
+    "stop": "shah",
+    "menuSeed": 51,
+    "par": 4,
+    "clue": "The Lego Ninjago Movie leads to The Big Sick. Cross into Hindi cinema with Kuch Kuch Hota Hai."
+  },
+  {
+    "start": "chrishemsworth",
+    "target": "akshay",
+    "rule": "family",
+    "menuSeed": 52,
+    "par": 4,
+    "clue": "Look for an Extraction actor in Sergeant. A Life of Pi credit leads to Hera Pheri."
+  },
+  {
+    "start": "kareena",
+    "target": "tomcruise",
+    "rule": "via",
+    "stop": "anil",
+    "menuSeed": 53,
+    "par": 3,
+    "clue": "Find the Kabhi Khushi Kabhie Gham star who worked with Anil in Fighter. Finish with a spy film."
+  },
+  {
+    "start": "dualipa",
+    "target": "drake",
+    "rule": "change",
+    "menuSeed": 54,
+    "par": 3,
+    "clue": "A talk show leads to a heist movie. Find a recording artist in the cast."
+  },
+  {
+    "start": "justinbieber",
+    "target": "serenawilliams",
+    "rule": "express",
+    "menuSeed": 55,
+    "par": 3,
+    "clue": "Two collaborations connect the singers to an Ocean’s 8 cameo."
+  },
+  {
+    "start": "ms",
+    "target": "amitabh",
+    "rule": "closed",
+    "stop": "shah",
+    "menuSeed": 56,
+    "par": 4,
+    "clue": "Find a World Cup teammate who married a Bodyguard actor. Follow that cast to a family drama."
+  },
+  {
+    "start": "ranbir",
+    "target": "shikhar",
+    "rule": "family",
+    "menuSeed": 57,
+    "par": 4,
+    "clue": "Start with Animal. A Mission Majnu cast member leads to Tarla, then Double XL."
+  },
+  {
+    "start": "christopherwalken",
+    "target": "cillianmurphy",
+    "rule": "via",
+    "stop": "christophernolan",
+    "menuSeed": 58,
+    "par": 4,
+    "clue": "Follow Father Figures to True Grit. The next two films share a director."
+  },
+  {
+    "start": "edsheeran",
+    "target": "ladygaga",
+    "rule": "change",
+    "menuSeed": 59,
+    "par": 3,
+    "clue": "Start with a pop duet. A talk-show guest recorded Shallow."
+  },
+  {
+    "start": "tomholland",
+    "target": "hrithik",
+    "rule": "express",
+    "menuSeed": 60,
+    "par": 4,
+    "clue": "A Chaos Walking actor has a credit in The Grudge. Follow a romantic comedy to a superhero film."
+  }
+]

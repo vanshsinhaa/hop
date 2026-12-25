@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#faf8f0">
+  <meta name="description" content="Connect famous people across sport, film, music and more. Discover 3,000 people through a new route and rule every day.">
+  <meta name="application-name" content="Hop">
+  <meta property="og:title" content="Hop · Daily Connections">
+  <meta property="og:description" content="Two famous faces. One line between them. Find the missing links in today’s puzzle.">
+  <title>Hop · Daily Connections</title>
+  <link rel="icon" href="assets/icon.svg">
+  <link rel="preload" href="assets/outfit.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <header>
+    <h1 aria-label="Hop"><button data-action="home" aria-label="Hop home">hop</button><svg viewBox="0 0 48 32" aria-hidden="true"><path d="M2 26Q19 -6 38 15" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M38 4Q39 14 48 15Q39 16 38 26Q36 17 27 15Q36 14 38 4" fill="#ff833e" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/></svg></h1><span class="strap">Daily<br>connections</span>
+    <nav aria-label="Game controls"></nav>
+  </header>
+  <main><p class="loading">Finding today’s route…</p></main>
+  <dialog aria-labelledby="modal-title"></dialog>
+  <div id="announce" class="sr" role="status"></div>
+  <noscript>Enable JavaScript to play Hop.</noscript>
+</body>
+</html>

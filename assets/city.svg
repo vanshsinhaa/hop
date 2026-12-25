@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 130" preserveAspectRatio="none" fill="#164ecc">
+ <defs>
+  <pattern id="lights" width="10" height="11" patternUnits="userSpaceOnUse"><path fill="#589bff" d="M2 1h4v5H2z"/></pattern>
+  <g id="tower">
+   <path d="M0 90V18h5V9h8V0h2v9h10v9h5v72"/>
+   <path fill="url(#lights)" d="M3 22h24v64H3z"/>
+  </g>
+  <g id="palm">
+   <path d="M6 65Q-1 27 0 4Q-7 30 1 66Z"/>
+   <path d="M0 5Q-4-16-24-7Q-12-8-6 1Q-22-9-32 12Q-18 2-6 5Q-22 8-17 25Q-11 11 0 6Q13 14 15 24Q19 11 6 4Q18 2 27 12Q22-8 6 0Q13-11 22-9Q8-16 0 5"/>
+  </g>
+  <g id="gate">
+   <path d="M0 90V39h5V22h-2v-4h3Q5 11 12 8l2-7 2 7q7 3 6 10h3v4h-2v11h7v-4h8V15h-2v-4h5V6h3v5h3V6h3v5h3V6h3v5h3V6h3v5h3V6h3v5h5v4h-2v14h8v4h7V22h-2v-4h3Q86 11 93 8l2-7 2 7q7 3 6 10h3v4h-2v17h5v51H77V62Q77 43 55 34Q32 43 32 62v28Z"/>
+   <path d="M7 89V67Q14 56 21 67v22M88 89V67Q95 56 102 67v22" fill="#4284fc"/>
+   <path d="M1 44H32M77 44H108M38 21h33M4 25h19M86 25h18" fill="none" stroke="#4885ed" stroke-width="3"/>
+   <path d="M11 34h5v7h-5zm81 0h5v7h-5zM13 50h5v7h-5zm78 0h5v7h-5z" fill="#74abff"/>
+  </g>
+  <g id="flood">
+   <path d="M-3 65H4L2 0H-1Z"/>
+   <rect x="-18" y="-12" width="36" height="19" rx="2"/>
+   <path stroke="#a2cfff" stroke-width="3" stroke-dasharray="3 2" d="M-14-7H15M-14-2H15M-14 3H15"/>
+  </g>
+  
+ </defs>
+ <!-- Far shore and apartment blocks -->
+ <path fill="#78b3ff" d="M0 84h39V61h31v13h55V52h20v25h56V63h19V49h28v30h24V64h27v20h15V69h40v-9h20v18h23V52h16V36h17v40h25V55h18v32h65V50h24v10h16V37h35v43h37V65h86V45h28v40h76v45H0z"/>
+ <g fill="#3671e0">
+  <use href="#tower" transform="translate(152 39) scale(.8)"/><use href="#tower" transform="translate(188 37) scale(.9)"/>
+  <use href="#tower" transform="translate(259 47) scale(.8)"/><use href="#tower" transform="translate(290 19) scale(.97)"/><use href="#tower" transform="translate(325 41) scale(.76)"/>
+  <use href="#tower" transform="translate(485 33) scale(1.1)"/><use href="#tower" transform="translate(521 6) scale(1.24)"/><use href="#tower" transform="translate(571 46) scale(.76)"/>
+  <use href="#tower" transform="translate(654 38) scale(.97)"/><use href="#tower" transform="translate(794 24)"/>
+ </g>
+ <g fill="#194fbb"><use href="#gate" transform="translate(45 27) scale(.94)"/><use href="#palm" transform="translate(19 40) scale(1.4)"/><use href="#palm" transform="translate(158 64) scale(.78)"/>
+ <use href="#flood" transform="translate(683 49) rotate(-16)"/><use href="#flood" transform="translate(786 39) rotate(14)"/>
+ <path d="M642 81Q737 49 825 80L811 115H656Z"/><path d="M648 86Q737 57 819 85M654 96Q737 70 813 94" stroke="#5b98ff" stroke-width="5" fill="none"/>
+ <use href="#palm" transform="translate(832 36) scale(-1.4 1.4)"/>
+ </g>
+ <path d="M0 106H840V130H0Z" fill="#133fa1"/>
+ <path d="M0 118H840M250 128H530" stroke="#3974df" stroke-width="3" stroke-dasharray="47 12 12 46 82 38"/>
+ <path d="M170 72H653V80H170ZM208 80h13v28h-13zm77 0h13v28h-13zm77 0h13v28h-13zm77 0h13v28h-13zm77 0h13v28h-13zm77 0h13v28h-13z" fill="#0c3898"/>
+ <path stroke="#86baff" stroke-width="2" d="M170 71H653"/>
+ 
+ <use href="#palm" transform="translate(186 77) scale(.83)"/><use href="#palm" transform="translate(640 57) rotate(10) scale(1.2)"/>
+ <path d="M0 130V91q11-10 24 1q12-14 23 5l11 33m91 0q0-33 17-28q18-16 32 0q20-5 24 28m388 0q0-24 16-20q22-24 41 0q18 0 18 20m102 0q0-37 19-30q15-22 34-8v38" fill="#0b348f"/>
+</svg>

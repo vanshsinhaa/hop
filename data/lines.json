@@ -1,0 +1,916 @@
+{
+  "cricket": [
+    {
+      "start": "ben",
+      "target": "shane",
+      "par": 3,
+      "menuSeed": 2018,
+      "rule": "local"
+    },
+    {
+      "start": "ms",
+      "target": "sunilnarine",
+      "par": 3,
+      "menuSeed": 2023,
+      "rule": "local"
+    },
+    {
+      "start": "mitchellstarc",
+      "target": "anmolpreetsingh",
+      "par": 3,
+      "menuSeed": 2027,
+      "rule": "local"
+    },
+    {
+      "start": "abidali",
+      "target": "ibrahimzadran",
+      "par": 3,
+      "menuSeed": 2006,
+      "rule": "local"
+    },
+    {
+      "start": "ellyseperry",
+      "target": "harmanpreetkaur",
+      "par": 3,
+      "menuSeed": 2005,
+      "rule": "local"
+    },
+    {
+      "start": "travishead",
+      "target": "sanju",
+      "par": 3,
+      "menuSeed": 2017,
+      "rule": "local"
+    },
+    {
+      "start": "mohammadnabi",
+      "target": "virat",
+      "par": 4,
+      "menuSeed": 2025,
+      "rule": "local"
+    },
+    {
+      "start": "mandeepsingh",
+      "target": "babarazam",
+      "par": 4,
+      "menuSeed": 2000,
+      "rule": "local"
+    },
+    {
+      "start": "ibrahimzadran",
+      "target": "shivam",
+      "par": 4,
+      "menuSeed": 2020,
+      "rule": "local"
+    },
+    {
+      "start": "mohammadnabi",
+      "target": "chrisjordan",
+      "par": 4,
+      "menuSeed": 2029,
+      "rule": "local"
+    },
+    {
+      "start": "ibrahimzadran",
+      "target": "sachin",
+      "par": 4,
+      "menuSeed": 2016,
+      "rule": "local"
+    },
+    {
+      "start": "mohammadnabi",
+      "target": "shreyas",
+      "par": 4,
+      "menuSeed": 2021,
+      "rule": "local"
+    },
+    {
+      "start": "babarazam",
+      "target": "sunilnarine",
+      "par": 4,
+      "menuSeed": 2023,
+      "rule": "express"
+    },
+    {
+      "start": "ibrahimzadran",
+      "target": "hardik",
+      "par": 4,
+      "menuSeed": 2004,
+      "rule": "express"
+    },
+    {
+      "start": "rohit",
+      "target": "ibrahimzadran",
+      "par": 4,
+      "menuSeed": 2006,
+      "rule": "express"
+    },
+    {
+      "start": "mandeepsingh",
+      "target": "fakharzaman",
+      "par": 5,
+      "menuSeed": 2030,
+      "rule": "express"
+    },
+    {
+      "start": "mandeepsingh",
+      "target": "imadwasim",
+      "par": 5,
+      "menuSeed": 2034,
+      "rule": "express"
+    },
+    {
+      "start": "sunilnarine",
+      "target": "shadabkhan",
+      "par": 5,
+      "menuSeed": 2041,
+      "rule": "express"
+    }
+  ],
+  "football": [
+    {
+      "start": "casemiro",
+      "target": "andresiniesta",
+      "par": 3,
+      "menuSeed": 2048,
+      "rule": "local"
+    },
+    {
+      "start": "pepe",
+      "target": "kylianmbappe",
+      "par": 3,
+      "menuSeed": 2054,
+      "rule": "local"
+    },
+    {
+      "start": "angeldimaria",
+      "target": "sergioramos",
+      "par": 3,
+      "menuSeed": 2071,
+      "rule": "local"
+    },
+    {
+      "start": "cristianoronaldo",
+      "target": "danialves",
+      "par": 3,
+      "menuSeed": 2062,
+      "rule": "local"
+    },
+    {
+      "start": "lionelmessi",
+      "target": "lucashernandez",
+      "par": 3,
+      "menuSeed": 2067,
+      "rule": "local"
+    },
+    {
+      "start": "hugolloris",
+      "target": "javiermascherano",
+      "par": 3,
+      "menuSeed": 2053,
+      "rule": "local"
+    },
+    {
+      "start": "thomasmeunier",
+      "target": "andresilva",
+      "par": 4,
+      "menuSeed": 2059,
+      "rule": "local"
+    },
+    {
+      "start": "nicolastagliafico",
+      "target": "raphaelguerreiro",
+      "par": 4,
+      "menuSeed": 2069,
+      "rule": "local"
+    },
+    {
+      "start": "ivanrakitic",
+      "target": "thiagosilva",
+      "par": 4,
+      "menuSeed": 2073,
+      "rule": "local"
+    },
+    {
+      "start": "sergiobusquets",
+      "target": "thomasmeunier",
+      "par": 4,
+      "menuSeed": 2074,
+      "rule": "local"
+    },
+    {
+      "start": "javiermascherano",
+      "target": "christianeriksen",
+      "par": 4,
+      "menuSeed": 2061,
+      "rule": "local"
+    },
+    {
+      "start": "pepe",
+      "target": "edinsoncavani",
+      "par": 4,
+      "menuSeed": 2051,
+      "rule": "local"
+    },
+    {
+      "start": "thiagosilva",
+      "target": "jordialba",
+      "par": 4,
+      "menuSeed": 2066,
+      "rule": "express"
+    },
+    {
+      "start": "raphaelguerreiro",
+      "target": "angeldimaria",
+      "par": 4,
+      "menuSeed": 2060,
+      "rule": "express"
+    },
+    {
+      "start": "andresilva",
+      "target": "andresiniesta",
+      "par": 4,
+      "menuSeed": 2048,
+      "rule": "express"
+    },
+    {
+      "start": "nicolastagliafico",
+      "target": "cristianoronaldo",
+      "par": 4,
+      "menuSeed": 2050,
+      "rule": "express"
+    },
+    {
+      "start": "christianeriksen",
+      "target": "ivanrakitic",
+      "par": 4,
+      "menuSeed": 2052,
+      "rule": "express"
+    },
+    {
+      "start": "pepe",
+      "target": "sergiobusquets",
+      "par": 4,
+      "menuSeed": 2058,
+      "rule": "express"
+    }
+  ],
+  "bollywood": [
+    {
+      "start": "ajay",
+      "target": "ranbir",
+      "par": 3,
+      "menuSeed": 2094,
+      "rule": "local"
+    },
+    {
+      "start": "anil",
+      "target": "shikhar",
+      "par": 3,
+      "menuSeed": 2100,
+      "rule": "local"
+    },
+    {
+      "start": "akshay",
+      "target": "aishwarya",
+      "par": 3,
+      "menuSeed": 2104,
+      "rule": "local"
+    },
+    {
+      "start": "alia",
+      "target": "katrina",
+      "par": 3,
+      "menuSeed": 2092,
+      "rule": "local"
+    },
+    {
+      "start": "kajol",
+      "target": "fatimasanashaikh",
+      "par": 3,
+      "menuSeed": 2086,
+      "rule": "local"
+    },
+    {
+      "start": "amitabh",
+      "target": "sonakshi",
+      "par": 3,
+      "menuSeed": 2101,
+      "rule": "local"
+    },
+    {
+      "start": "seemapahwa",
+      "target": "aamir",
+      "par": 4,
+      "menuSeed": 2103,
+      "rule": "local"
+    },
+    {
+      "start": "shefalishah",
+      "target": "saif",
+      "par": 4,
+      "menuSeed": 2097,
+      "rule": "local"
+    },
+    {
+      "start": "anupam",
+      "target": "athiya",
+      "par": 4,
+      "menuSeed": 2084,
+      "rule": "local"
+    },
+    {
+      "start": "sanjaydutt",
+      "target": "vijay",
+      "par": 4,
+      "menuSeed": 2113,
+      "rule": "local"
+    },
+    {
+      "start": "alia",
+      "target": "kapilsharma",
+      "par": 4,
+      "menuSeed": 2090,
+      "rule": "local"
+    },
+    {
+      "start": "priyanka",
+      "target": "shikhar",
+      "par": 4,
+      "menuSeed": 2100,
+      "rule": "local"
+    },
+    {
+      "start": "seemapahwa",
+      "target": "preity",
+      "par": 4,
+      "menuSeed": 2107,
+      "rule": "express"
+    },
+    {
+      "start": "sanjaydutt",
+      "target": "varun",
+      "par": 4,
+      "menuSeed": 2112,
+      "rule": "express"
+    },
+    {
+      "start": "shefalishah",
+      "target": "nayanthara",
+      "par": 4,
+      "menuSeed": 2106,
+      "rule": "express"
+    },
+    {
+      "start": "kareena",
+      "target": "kapilsharma",
+      "par": 5,
+      "menuSeed": 2090,
+      "rule": "express"
+    },
+    {
+      "start": "deepika",
+      "target": "kapilsharma",
+      "par": 5,
+      "menuSeed": 2090,
+      "rule": "express"
+    },
+    {
+      "start": "suniel",
+      "target": "kapilsharma",
+      "par": 5,
+      "menuSeed": 2090,
+      "rule": "express"
+    }
+  ],
+  "hollywood": [
+    {
+      "start": "priyanka",
+      "target": "christophernolan",
+      "par": 3,
+      "menuSeed": 2120,
+      "rule": "local"
+    },
+    {
+      "start": "margotrobbie",
+      "target": "deepika",
+      "par": 3,
+      "menuSeed": 2123,
+      "rule": "local"
+    },
+    {
+      "start": "samuelljackson",
+      "target": "lebronjames",
+      "par": 3,
+      "menuSeed": 2132,
+      "rule": "local"
+    },
+    {
+      "start": "tomcruise",
+      "target": "andrewgarfield",
+      "par": 3,
+      "menuSeed": 2162,
+      "rule": "local"
+    },
+    {
+      "start": "scarlettjohansson",
+      "target": "lupitanyongo",
+      "par": 3,
+      "menuSeed": 2167,
+      "rule": "local"
+    },
+    {
+      "start": "robertdowneyjr",
+      "target": "alia",
+      "par": 3,
+      "menuSeed": 2115,
+      "rule": "local"
+    },
+    {
+      "start": "rihanna",
+      "target": "keanureeves",
+      "par": 4,
+      "menuSeed": 2129,
+      "rule": "local"
+    },
+    {
+      "start": "leonardodicaprio",
+      "target": "jackiechan",
+      "par": 4,
+      "menuSeed": 2127,
+      "rule": "local"
+    },
+    {
+      "start": "anthonymackie",
+      "target": "michaeljordan",
+      "par": 4,
+      "menuSeed": 2135,
+      "rule": "local"
+    },
+    {
+      "start": "brielarson",
+      "target": "shakira",
+      "par": 4,
+      "menuSeed": 2142,
+      "rule": "local"
+    },
+    {
+      "start": "tobeymaguire",
+      "target": "taylorswift",
+      "par": 4,
+      "menuSeed": 2143,
+      "rule": "local"
+    },
+    {
+      "start": "elizabetholsen",
+      "target": "danielradcliffe",
+      "par": 4,
+      "menuSeed": 2122,
+      "rule": "local"
+    },
+    {
+      "start": "zendaya",
+      "target": "tomhanks",
+      "par": 4,
+      "menuSeed": 2161,
+      "rule": "express"
+    },
+    {
+      "start": "dwaynejohnson",
+      "target": "bradleycooper",
+      "par": 4,
+      "menuSeed": 2118,
+      "rule": "express"
+    },
+    {
+      "start": "joshbrolin",
+      "target": "georgeclooney",
+      "par": 4,
+      "menuSeed": 2153,
+      "rule": "express"
+    },
+    {
+      "start": "jeremyrenner",
+      "target": "eltonjohn",
+      "par": 5,
+      "menuSeed": 2152,
+      "rule": "express"
+    },
+    {
+      "start": "chrisevans",
+      "target": "ladygaga",
+      "par": 5,
+      "menuSeed": 2131,
+      "rule": "express"
+    },
+    {
+      "start": "chrishemsworth",
+      "target": "edsheeran",
+      "par": 5,
+      "menuSeed": 2125,
+      "rule": "express"
+    }
+  ],
+  "music": [
+    {
+      "start": "rihanna",
+      "target": "edsheeran",
+      "par": 3,
+      "menuSeed": 2175,
+      "rule": "local"
+    },
+    {
+      "start": "justinbieber",
+      "target": "dualipa",
+      "par": 3,
+      "menuSeed": 2174,
+      "rule": "local"
+    },
+    {
+      "start": "taylorswift",
+      "target": "eminem",
+      "par": 3,
+      "menuSeed": 2176,
+      "rule": "local"
+    },
+    {
+      "start": "drake",
+      "target": "camilacabello",
+      "par": 3,
+      "menuSeed": 2190,
+      "rule": "local"
+    },
+    {
+      "start": "arianagrande",
+      "target": "kendricklamar",
+      "par": 3,
+      "menuSeed": 2179,
+      "rule": "local"
+    },
+    {
+      "start": "chrisbrown",
+      "target": "ladygaga",
+      "par": 3,
+      "menuSeed": 2180,
+      "rule": "local"
+    },
+    {
+      "start": "shakira",
+      "target": "eltonjohn",
+      "par": 4,
+      "menuSeed": 2193,
+      "rule": "local"
+    },
+    {
+      "start": "icespice",
+      "target": "paulmccartney",
+      "par": 4,
+      "menuSeed": 2194,
+      "rule": "local"
+    },
+    {
+      "start": "djkhaled",
+      "target": "bradleycooper",
+      "par": 4,
+      "menuSeed": 2172,
+      "rule": "local"
+    },
+    {
+      "start": "calvinharris",
+      "target": "timmcgraw",
+      "par": 4,
+      "menuSeed": 2185,
+      "rule": "local"
+    },
+    {
+      "start": "kendricklamar",
+      "target": "william",
+      "par": 4,
+      "menuSeed": 2186,
+      "rule": "local"
+    },
+    {
+      "start": "drake",
+      "target": "billyraycyrus",
+      "par": 4,
+      "menuSeed": 2188,
+      "rule": "local"
+    },
+    {
+      "start": "taylorswift",
+      "target": "dualipa",
+      "par": 4,
+      "menuSeed": 2174,
+      "rule": "express"
+    },
+    {
+      "start": "justinbieber",
+      "target": "eltonjohn",
+      "par": 4,
+      "menuSeed": 2193,
+      "rule": "express"
+    },
+    {
+      "start": "arianagrande",
+      "target": "eminem",
+      "par": 4,
+      "menuSeed": 2176,
+      "rule": "express"
+    },
+    {
+      "start": "edsheeran",
+      "target": "billyraycyrus",
+      "par": 5,
+      "menuSeed": 2188,
+      "rule": "express"
+    },
+    {
+      "start": "rihanna",
+      "target": "bradleycooper",
+      "par": 5,
+      "menuSeed": 2172,
+      "rule": "express"
+    },
+    {
+      "start": "ladygaga",
+      "target": "timmcgraw",
+      "par": 5,
+      "menuSeed": 2185,
+      "rule": "express"
+    }
+  ],
+  "marvel": [
+    {
+      "start": "anthonymackie",
+      "target": "andrewgarfield",
+      "par": 3,
+      "menuSeed": 2220,
+      "rule": "local"
+    },
+    {
+      "start": "elizabetholsen",
+      "target": "tomholland",
+      "par": 3,
+      "menuSeed": 2205,
+      "rule": "local"
+    },
+    {
+      "start": "scarlettjohansson",
+      "target": "samuelljackson",
+      "par": 3,
+      "menuSeed": 2202,
+      "rule": "local"
+    },
+    {
+      "start": "jeremyrenner",
+      "target": "benedictcumberbatch",
+      "par": 3,
+      "menuSeed": 2208,
+      "rule": "local"
+    },
+    {
+      "start": "jacobbatalon",
+      "target": "brielarson",
+      "par": 3,
+      "menuSeed": 2223,
+      "rule": "local"
+    },
+    {
+      "start": "gwynethpaltrow",
+      "target": "tobeymaguire",
+      "par": 3,
+      "menuSeed": 2230,
+      "rule": "local"
+    },
+    {
+      "start": "chrisevans",
+      "target": "lupitanyongo",
+      "par": 4,
+      "menuSeed": 2226,
+      "rule": "local"
+    },
+    {
+      "start": "robertdowneyjr",
+      "target": "paulbettany",
+      "par": 4,
+      "menuSeed": 2228,
+      "rule": "local"
+    },
+    {
+      "start": "zendaya",
+      "target": "benmendelsohn",
+      "par": 4,
+      "menuSeed": 2196,
+      "rule": "local"
+    },
+    {
+      "start": "markruffalo",
+      "target": "florencepugh",
+      "par": 4,
+      "menuSeed": 2198,
+      "rule": "local"
+    },
+    {
+      "start": "anthonymackie",
+      "target": "billmurray",
+      "par": 4,
+      "menuSeed": 2209,
+      "rule": "local"
+    },
+    {
+      "start": "benedictwong",
+      "target": "michaelkeaton",
+      "par": 4,
+      "menuSeed": 2201,
+      "rule": "local"
+    },
+    {
+      "start": "elizabetholsen",
+      "target": "jbsmoove",
+      "par": 4,
+      "menuSeed": 2215,
+      "rule": "express"
+    },
+    {
+      "start": "jeremyrenner",
+      "target": "lupitanyongo",
+      "par": 4,
+      "menuSeed": 2226,
+      "rule": "express"
+    },
+    {
+      "start": "scarlettjohansson",
+      "target": "brielarson",
+      "par": 4,
+      "menuSeed": 2223,
+      "rule": "express"
+    },
+    {
+      "start": "chrisevans",
+      "target": "jasonschwartzman",
+      "par": 5,
+      "menuSeed": 2214,
+      "rule": "express"
+    },
+    {
+      "start": "benmendelsohn",
+      "target": "florencepugh",
+      "par": 5,
+      "menuSeed": 2198,
+      "rule": "express"
+    },
+    {
+      "start": "benedictcumberbatch",
+      "target": "andrewgarfield",
+      "par": 5,
+      "menuSeed": 2220,
+      "rule": "express"
+    }
+  ],
+  "cross": [
+    {
+      "start": "casemiro",
+      "target": "alia",
+      "par": 3,
+      "menuSeed": 2233,
+      "theme": "Football × Bollywood",
+      "rule": "local"
+    },
+    {
+      "start": "hardik",
+      "target": "anil",
+      "par": 3,
+      "menuSeed": 2236,
+      "theme": "Cricket × Bollywood",
+      "rule": "local"
+    },
+    {
+      "start": "drake",
+      "target": "chrishemsworth",
+      "par": 3,
+      "menuSeed": 2241,
+      "theme": "Music × Marvel",
+      "rule": "local"
+    },
+    {
+      "start": "kendricklamar",
+      "target": "christophernolan",
+      "par": 3,
+      "menuSeed": 2242,
+      "theme": "Music × Hollywood",
+      "rule": "local"
+    },
+    {
+      "start": "amitabh",
+      "target": "dualipa",
+      "par": 3,
+      "menuSeed": 2248,
+      "theme": "Bollywood × Music",
+      "rule": "local"
+    },
+    {
+      "start": "keanureeves",
+      "target": "ranbir",
+      "par": 3,
+      "menuSeed": 2274,
+      "theme": "Hollywood × Bollywood",
+      "rule": "local"
+    },
+    {
+      "start": "arianagrande",
+      "target": "lebronjames",
+      "par": 4,
+      "menuSeed": 2266,
+      "theme": "Music × Basketball",
+      "rule": "local"
+    },
+    {
+      "start": "samuelljackson",
+      "target": "shikhar",
+      "par": 4,
+      "menuSeed": 2286,
+      "theme": "Marvel × Cricket",
+      "rule": "local"
+    },
+    {
+      "start": "priyanka",
+      "target": "michaeljordan",
+      "par": 4,
+      "menuSeed": 2270,
+      "theme": "Bollywood × Basketball",
+      "rule": "local"
+    },
+    {
+      "start": "joshbrolin",
+      "target": "saif",
+      "par": 4,
+      "menuSeed": 2279,
+      "theme": "Marvel × Bollywood",
+      "rule": "local"
+    },
+    {
+      "start": "neymar",
+      "target": "harrisonford",
+      "par": 4,
+      "menuSeed": 2307,
+      "theme": "Football × Hollywood",
+      "rule": "local"
+    },
+    {
+      "start": "lionelmessi",
+      "target": "edsheeran",
+      "par": 4,
+      "menuSeed": 2250,
+      "theme": "Football × Music",
+      "rule": "local"
+    },
+    {
+      "start": "virat",
+      "target": "georgeclooney",
+      "par": 4,
+      "menuSeed": 2305,
+      "theme": "Cricket × Hollywood",
+      "rule": "express"
+    },
+    {
+      "start": "tobeymaguire",
+      "target": "danialves",
+      "par": 4,
+      "menuSeed": 2303,
+      "theme": "Marvel × Football",
+      "rule": "express"
+    },
+    {
+      "start": "justinbieber",
+      "target": "elizabetholsen",
+      "par": 4,
+      "menuSeed": 2322,
+      "theme": "Music × Marvel",
+      "rule": "express"
+    },
+    {
+      "start": "jackblack",
+      "target": "aamir",
+      "par": 5,
+      "menuSeed": 2296,
+      "theme": "Hollywood × Bollywood",
+      "rule": "express"
+    },
+    {
+      "start": "tomholland",
+      "target": "kajol",
+      "par": 5,
+      "menuSeed": 2258,
+      "theme": "Marvel × Bollywood",
+      "rule": "express"
+    },
+    {
+      "start": "john",
+      "target": "ben",
+      "par": 5,
+      "menuSeed": 2300,
+      "theme": "Bollywood × Cricket",
+      "rule": "express"
+    }
+  ]
+}
