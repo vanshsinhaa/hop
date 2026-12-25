@@ -35,12 +35,14 @@ let browsing = !!line && (line === 'all' || !params.has('route')),
 const runId = (n) => (mix ? mix + '-' + seed : n)
 const free =
   !window.hopPlaytest && (!!line || !!mix || params.has('play') || location.hash.startsWith('#play-'))
-const testing =
-  free ||
+// The playtest harness always runs the original game. The extra play modes
+// are ordinary play and keep whichever version the player is in.
+const harness =
   window.hopPlaytest === true ||
   (!window.hopData &&
     ['127.0.0.1', 'localhost', '[::1]'].includes(location.hostname) &&
     testParam !== null)
+const testing = free || harness
 // A forced preview never overwrites a player's random assignment.
 const preview = ['a', 'b', 'c'].includes(params.get('ui')) ? params.get('ui') : null
 const experiment = !testing && !window.hopData && !!$('meta[name=hop-stats]')
@@ -63,13 +65,16 @@ function chooseLayout() {
     return 'a'
   }
 }
-const layout = testing?'a':chooseLayout()
+const layout = harness?'a':chooseLayout()
 // B and C are the same article game wearing different skins; A is the card game.
-const reading=layout==='b'||layout==='c'
+// Lines, crossovers and free play keep the card rules in every version, so the
+// article engine drives the daily only — the look carries across regardless.
+const article=layout==='b'||layout==='c'
+const reading=article&&!testing
 const arcade=layout==='c'
 const layoutName={a:'classic',b:'reader',c:'arcade'}[layout]
 let articles={}
-if(reading)document.title=arcade?'Hop · Link Quest':'Hop · Article trail'
+if(article)document.title=arcade?'Hop · Link Quest':'Hop · Article trail'
 document.documentElement.dataset.ui = layout
 async function comparison() {
   modal(
@@ -340,13 +345,15 @@ function landing() {
    ${extraModes()}
    <footer>${memoryOnly ? 'Storage unavailable' : 'New puzzle at midnight IST'}<button data-action="credits">Photo credits</button></footer>`
 }
+// A preview must survive a jump between modes, or the player lands back in A.
+const carry = (query) => (preview ? (query ? query + '&' : '') + 'ui=' + preview : query)
 function navigate(query) {
   if (location.protocol === 'file:') {
     const url = new URL(location.href)
     url.hash = query === 'play=choose' ? 'play-choose' : query
     history.pushState(null, '', url)
     location.reload()
-  } else location.href = './?' + query
+  } else location.href = './?' + carry(query)
 }
 function readProgress(id) {
   try {
@@ -815,6 +822,7 @@ function watch(running){
 }
 function render(animate = false) {
   document.body.classList.toggle('reading',reading&&!home&&!state?.finished)
+  document.body.classList.toggle('article',reading)
 
   if (browsing && !practice) {
     main.innerHTML =
@@ -1275,7 +1283,7 @@ document.addEventListener('click', (event) => {
       if (testing) {
         if (free && location.protocol === 'file:') {
           navigate('')
-        } else location.href = location.protocol === 'file:' ? './Hop.html' : './?home'
+        } else location.href = location.protocol === 'file:' ? './Hop.html' : './?' + carry('home')
         return
       }
       home = true
